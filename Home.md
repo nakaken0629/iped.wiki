@@ -1,11 +1,11 @@
 iPEDは、医療系の学生が学部を超えて情報共有を行うためのツールです。
 簡易的なSNSとしての機能を提供します。
 
-# ログイン画面
-![](/nakaken0629/iped/blob/master/wiki/image/iped_login.png)
+# 画面一覧
 
-# ミーティング画面
-![](/nakaken0629/iped/blob/master/wiki/image/iped_meeting.png)
+iPEDで用意されている基本的な画面の一覧です。
 
-# インタビュー画面
-![](/nakaken0629/iped/blob/master/wiki/image/iped_interview.png)
+* [ログイン画面](ログイン画面)
+* [ミーティング画面](ログイン画面)
+* [インタビュー画面](インタビュー画面)
+* [資料画面](資料画面)
